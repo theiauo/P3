@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Responsive Website</title>
+    <!-- Simple way to load Tailwind CSS for beginners -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-850 flex flex-col min-h-screen">
+
+    <!-- Header & Navigation Section -->
+    <header class="bg-blue-600 text-white p-4 shadow-md">
+        <div class="max-w-4xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
+            <h1 class="text-2xl font-bold tracking-wide">WebDev Basics</h1>
+            <nav>
+                <ul class="flex gap-6 font-medium">
+                    <li><a href="#" class="hover:underline">Home</a></li>
+                    <li><a href="#" class="hover:underline">About</a></li>
+                    <li><a href="#" class="hover:underline">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Section -->
+    <main class="max-w-4xl mx-auto p-6 my-8 bg-white rounded-lg shadow-sm flex-grow">
+        <h2 class="text-3xl font-bold mb-4 text-blue-600">What is Modern Web Development?</h2>
+        
+        <p class="mb-4 text-lg leading-relaxed">
+            Modern web development is all about creating websites that look great and work smoothly on any screen, whether it's a tiny smartphone or a massive desktop monitor. This approach is called **responsive design**.
+        </p>
+        
+        <p class="mb-6 text-lg leading-relaxed">
+            Instead of building separate websites for phones and computers, we use flexible layouts and smart CSS tools like Tailwind or Bootstrap. By starting with a "mobile-first" mindset, we make sure the core experience is fast and readable for everyone, then beautifully expand the layout as screens get wider.
+        </p>
+
+        <!-- A simple responsive card layout to practice grid styling -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
+            <div class="p-4 bg-blue-50 border-l-4 border-blue-500 rounded">
+                <h3 class="font-bold text-lg mb-1">HTML5 & CSS3</h3>
+                <p class="text-gray-600">The essential building blocks and structural foundation of every page on the internet.</p>
+            </div>
+            <div class="p-4 bg-green-50 border-l-4 border-green-500 rounded">
+                <h3 class="font-bold text-lg mb-1">Utility Frameworks</h3>
+                <p class="text-gray-600">Tools like Tailwind let you style elements quickly by adding simple words right into your HTML.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="bg-gray-800 text-gray-400 text-center p-4 mt-auto">
+        <div class="max-w-4xl mx-auto text-sm">
+            <p>&copy; 2026 WebDev Basics. Built with learning in mind.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
